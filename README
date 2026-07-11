@@ -1,0 +1,45 @@
+# Real-Time Sign Language Recognition using CNN
+
+## Overview
+
+This project recognizes American Sign Language (ASL) alphabet hand gestures using a Convolutional Neural Network (CNN). The trained model can predict hand signs from images and live webcam input.
+
+## Features
+
+- Real-time webcam prediction
+- ASL alphabet recognition
+- TensorFlow & Keras model
+- OpenCV image processing
+- Confidence score display
+
+## Technologies
+
+- Python
+- TensorFlow
+- OpenCV
+- NumPy
+- Matplotlib
+
+## Dataset
+
+ASL Alphabet Dataset (24 static classes)
+
+## Project Structure
+
+train.py – Train the CNN model
+
+predict.py – Predict from an image
+
+realtime.py – Webcam detection
+
+## Installation
+
+pip install -r requirements.txt
+
+## Run
+
+python train.py
+
+python predict.py
+
+python realtime.py
